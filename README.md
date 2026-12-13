@@ -33,7 +33,7 @@ The application allows users to log in, view a list of users, search for users, 
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/Raman-THARU/React-Demo-App.git)
 ```
 
 Go to the project folder:
